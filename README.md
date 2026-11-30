@@ -14,11 +14,11 @@ x install stylelint
 
 ## Code insight
 
-Total: **121,719** lines of code across **961** files in the top 5 languages.
+Total: **121,846** lines of code across **961** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 112,409 | 6,804 | 13,366 | 835 |
+| JavaScript | 112,536 | 6,844 | 13,395 | 835 |
 | Json | 7,224 | 0 | 0 | 53 |
 | TypeScript | 1,371 | 472 | 124 | 3 |
 | Css | 554 | 238 | 158 | 64 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `18.1.0` (2026-11-20)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-30
 
 ## Popularity
 
-- **Stars**: 11,560 · **Forks**: 1,183 · **Open issues**: 3,739 · **Contributors**: 437
+- **Stars**: 11,563 · **Forks**: 1,166 · **Open issues**: 3,739 · **Contributors**: 437
 
 ## Totals (cumulative)
 
-- **Releases**: 279 · **Merged PRs**: 5098 · **Open PRs**: 6 · **Closed issues**: 3636 · **Open issues**: 103 · **Commits**: 8132
+- **Releases**: 279 · **Merged PRs**: 5101 · **Open PRs**: 3 · **Closed issues**: 3637 · **Open issues**: 102 · **Commits**: 8135
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 46 | 5 | 5 | 4 | 35 |
-| last60d | 2026-09-30 | 4 | 108 | 5 | 9 | 6 | 118 |
-| 90d | 2026-08-31 | 5 | 174 | 5 | 15 | 7 | 166 |
-| last180d | 2026-06-02 | 8 | 272 | 6 | 47 | 9 | 262 |
-| 360d | 2025-12-04 | 24 | 581 | 6 | 139 | 11 | 569 |
-| last720d | 2024-12-09 | 46 | 1036 | 6 | 319 | 31 | 1060 |
+| 30d | 2026-10-31 | 2 | 49 | 2 | 6 | 2 | 38 |
+| last60d | 2026-10-01 | 4 | 106 | 2 | 10 | 5 | 121 |
+| 90d | 2026-09-01 | 5 | 177 | 2 | 16 | 6 | 169 |
+| last180d | 2026-06-03 | 8 | 272 | 3 | 46 | 8 | 265 |
+| 360d | 2025-12-05 | 24 | 579 | 3 | 138 | 10 | 572 |
+| last720d | 2024-12-10 | 46 | 1037 | 3 | 319 | 30 | 1059 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for stylelint lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:59:49Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T10:55:09Z._
