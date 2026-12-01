@@ -26,7 +26,7 @@ Total: **121,846** lines of code across **961** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.6 / 10**
+Overall score: **7.5 / 10**
 
 Lowest-scoring checks:
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,563 · **Forks**: 1,166 · **Open issues**: 3,739 · **Contributors**: 437
+- **Stars**: 11,565 · **Forks**: 1,166 · **Open issues**: 3,740 · **Contributors**: 437
 
 ## Totals (cumulative)
 
-- **Releases**: 279 · **Merged PRs**: 5101 · **Open PRs**: 3 · **Closed issues**: 3637 · **Open issues**: 102 · **Commits**: 8135
+- **Releases**: 279 · **Merged PRs**: 5101 · **Open PRs**: 3 · **Closed issues**: 3637 · **Open issues**: 103 · **Commits**: 8135
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 49 | 2 | 6 | 2 | 38 |
-| last60d | 2026-10-01 | 4 | 106 | 2 | 10 | 5 | 121 |
-| 90d | 2026-09-01 | 5 | 177 | 2 | 16 | 6 | 169 |
-| last180d | 2026-06-03 | 8 | 272 | 3 | 46 | 8 | 265 |
-| 360d | 2025-12-05 | 24 | 579 | 3 | 138 | 10 | 572 |
-| last720d | 2024-12-10 | 46 | 1037 | 3 | 319 | 30 | 1059 |
+| 30d | 2026-11-01 | 2 | 49 | 2 | 6 | 3 | 38 |
+| last60d | 2026-10-02 | 3 | 106 | 2 | 10 | 6 | 121 |
+| 90d | 2026-09-02 | 5 | 169 | 2 | 16 | 7 | 169 |
+| last180d | 2026-06-04 | 8 | 270 | 3 | 45 | 9 | 265 |
+| 360d | 2025-12-06 | 24 | 571 | 3 | 137 | 11 | 572 |
+| last720d | 2024-12-11 | 46 | 1035 | 3 | 318 | 31 | 1057 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for stylelint lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:55:09Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:16:48Z._
