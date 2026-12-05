@@ -13,7 +13,7 @@
 - repo: homebrew
   srcname: stylelint
   visiblename: stylelint
-  version: 18.1.0
+  version: 18.2.0
   origversion: null
   status: newest
   summary: Modern CSS linter
@@ -72,10 +72,21 @@
     - me@momee.mt
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: stylelint
   visiblename: stylelint
   version: 17.16.0
+  origversion: null
+  status: outdated
+  summary: Mighty CSS linter that helps you avoid errors and enforce conventions
+  maintainers:
+    - kamadorueda@gmail.com
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: stylelint
+  visiblename: stylelint
+  version: 18.1.0
   origversion: null
   status: outdated
   summary: Mighty CSS linter that helps you avoid errors and enforce conventions
