@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,573 · **Forks**: 1,156 · **Open issues**: 3,741 · **Contributors**: 437
+- **Stars**: 11,574 · **Forks**: 1,157 · **Open issues**: 3,741 · **Contributors**: 437
 
 ## Totals (cumulative)
 
@@ -57,21 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 45 | 3 | 5 | 3 | 45 |
-| last60d | 2026-10-06 | 4 | 113 | 3 | 9 | 6 | 128 |
-| 90d | 2026-09-06 | 5 | 173 | 3 | 16 | 7 | 176 |
-| last180d | 2026-06-08 | 8 | 272 | 4 | 40 | 9 | 272 |
-| 360d | 2025-12-10 | 25 | 573 | 4 | 137 | 11 | 579 |
-| last720d | 2024-12-15 | 47 | 1037 | 4 | 315 | 30 | 1057 |
-
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/stylelint). **1** are ✅ on the latest upstream release, **8** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `18.2.0` | ✅ latest |
-| Nix unstable | `18.1.0` | ⚠️ outdated |
+| 30d | 2026-11-06 | 2 | 35 | 3 | 5 | 3 | 0 |
+| last60d | 2026-10-07 | 4 | 109 | 3 | 9 | 6 | 0 |
+| 90d | 2026-09-07 | 5 | 172 | 3 | 16 | 7 | 0 |
+| last180d | 2026-06-09 | 8 | 271 | 4 | 40 | 9 | 0 |
+| 360d | 2025-12-11 | 25 | 569 | 4 | 137 | 11 | 0 |
+| last720d | 2024-12-16 | 46 | 1032 | 4 | 314 | 29 | 1055 |
 
 ## Improve this data
 
@@ -82,4 +73,4 @@ Install metadata for stylelint lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:55:43Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:25:42Z._
