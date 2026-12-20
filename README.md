@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,579 · **Forks**: 1,120 · **Open issues**: 3,744 · **Contributors**: 436
+- **Stars**: 11,582 · **Forks**: 1,119 · **Open issues**: 3,745 · **Contributors**: 436
 
 ## Totals (cumulative)
 
-- **Releases**: 280 · **Merged PRs**: 5116 · **Open PRs**: 9 · **Closed issues**: 3638 · **Open issues**: 106 · **Commits**: 8150
+- **Releases**: 280 · **Merged PRs**: 5116 · **Open PRs**: 8 · **Closed issues**: 3638 · **Open issues**: 107 · **Commits**: 8150
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 30 | 8 | 3 | 4 | 30 |
-| last60d | 2026-10-20 | 4 | 82 | 8 | 7 | 7 | 85 |
-| 90d | 2026-09-20 | 5 | 154 | 8 | 14 | 9 | 160 |
-| last180d | 2026-06-22 | 8 | 265 | 9 | 38 | 12 | 266 |
-| 360d | 2025-12-24 | 25 | 556 | 9 | 134 | 14 | 561 |
-| last720d | 2024-12-29 | 46 | 1013 | 9 | 299 | 30 | 1047 |
+| 30d | 2026-11-20 | 2 | 28 | 7 | 3 | 5 | 30 |
+| last60d | 2026-10-21 | 4 | 77 | 7 | 7 | 8 | 85 |
+| 90d | 2026-09-21 | 5 | 154 | 7 | 14 | 10 | 160 |
+| last180d | 2026-06-23 | 8 | 265 | 8 | 38 | 13 | 266 |
+| 360d | 2025-12-25 | 25 | 556 | 8 | 134 | 15 | 561 |
+| last720d | 2024-12-30 | 46 | 1004 | 8 | 297 | 31 | 1039 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for stylelint lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:17:44Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:46:30Z._
