@@ -26,7 +26,7 @@ Total: **122,685** lines of code across **961** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.5 / 10**
+Overall score: **7.4 / 10**
 
 Lowest-scoring checks:
 
@@ -47,22 +47,31 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,583 · **Forks**: 1,050 · **Open issues**: 3,746 · **Contributors**: 438
+- **Stars**: 11,585 · **Forks**: 1,051 · **Open issues**: 3,747 · **Contributors**: 438
 
 ## Totals (cumulative)
 
-- **Releases**: 280 · **Merged PRs**: 5123 · **Open PRs**: 5 · **Closed issues**: 3646 · **Open issues**: 100 · **Commits**: 8157
+- **Releases**: 280 · **Merged PRs**: 5123 · **Open PRs**: 9 · **Closed issues**: 3646 · **Open issues**: 101 · **Commits**: 8157
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 35 | 4 | 5 | 3 | 27 |
-| last60d | 2026-10-23 | 3 | 82 | 4 | 12 | 4 | 81 |
-| 90d | 2026-09-23 | 5 | 153 | 4 | 17 | 6 | 156 |
-| last180d | 2026-06-25 | 8 | 267 | 5 | 43 | 9 | 268 |
-| 360d | 2025-12-27 | 25 | 562 | 5 | 139 | 11 | 563 |
-| last720d | 2025-01-01 | 46 | 1007 | 5 | 303 | 26 | 1038 |
+| 30d | 2026-11-23 | 1 | 32 | 8 | 5 | 4 | 27 |
+| last60d | 2026-10-24 | 3 | 82 | 8 | 12 | 5 | 81 |
+| 90d | 2026-09-24 | 5 | 153 | 8 | 17 | 7 | 156 |
+| last180d | 2026-06-26 | 7 | 267 | 9 | 43 | 10 | 268 |
+| 360d | 2025-12-28 | 25 | 561 | 9 | 138 | 12 | 563 |
+| last720d | 2025-01-02 | 46 | 1006 | 9 | 303 | 27 | 1034 |
+
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/stylelint). **2** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `18.2.0` | ✅ latest |
+| Nix unstable | `18.2.0` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +82,4 @@ Install metadata for stylelint lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:26:28Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:41:49Z._
