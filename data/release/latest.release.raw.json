@@ -43,13 +43,13 @@
   "body": "It fixes 4 bugs.\r\n\r\n* Fixed: performance regression for file paths in many directories (#9676) (@christianvuerings).\r\n* Fixed: `NoFilesFoundError` message for escaped input paths (#9686) (@ybiquitous).\r\n* Fixed: `meta.url` missing trailing slashes for rules (#9684) (@lishaduck).\r\n* Fixed: `font-weight-notation` false positives and negatives for `font` shorthands with `normal` and a named weight (#9672) (@jeddy3).\r\n",
   "reactions": {
     "url": "https://api.github.com/repos/stylelint/stylelint/releases/466171418/reactions",
-    "total_count": 1,
+    "total_count": 2,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
     "confused": 0,
-    "heart": 1,
+    "heart": 2,
     "rocket": 0,
     "eyes": 0
   },
