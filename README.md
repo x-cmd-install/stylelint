@@ -14,12 +14,12 @@ x install stylelint
 
 ## Code insight
 
-Total: **122,685** lines of code across **961** files in the top 5 languages.
+Total: **122,768** lines of code across **961** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 113,383 | 6,851 | 13,483 | 835 |
-| Json | 7,208 | 0 | 0 | 53 |
+| JavaScript | 113,448 | 6,855 | 13,484 | 835 |
+| Json | 7,226 | 0 | 0 | 53 |
 | TypeScript | 1,379 | 472 | 124 | 3 |
 | Css | 554 | 238 | 158 | 64 |
 | Sass | 92 | 20 | 27 | 6 |
@@ -42,36 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `18.2.0` (2026-12-02)
-- **Last commit**: 2026-12-20
+- **Latest**: `18.3.0` (2026-12-23)
+- **Last commit**: 2026-12-23
 
 ## Popularity
 
-- **Stars**: 11,585 · **Forks**: 1,051 · **Open issues**: 3,747 · **Contributors**: 438
+- **Stars**: 11,581 · **Forks**: 1,051 · **Open issues**: 3,748 · **Contributors**: 440
 
 ## Totals (cumulative)
 
-- **Releases**: 280 · **Merged PRs**: 5123 · **Open PRs**: 9 · **Closed issues**: 3646 · **Open issues**: 101 · **Commits**: 8157
+- **Releases**: 281 · **Merged PRs**: 5130 · **Open PRs**: 6 · **Closed issues**: 3648 · **Open issues**: 100 · **Commits**: 8164
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 32 | 8 | 5 | 4 | 27 |
-| last60d | 2026-10-24 | 3 | 82 | 8 | 12 | 5 | 81 |
-| 90d | 2026-09-24 | 5 | 153 | 8 | 17 | 7 | 156 |
-| last180d | 2026-06-26 | 7 | 267 | 9 | 43 | 10 | 268 |
-| 360d | 2025-12-28 | 25 | 561 | 9 | 138 | 12 | 563 |
-| last720d | 2025-01-02 | 46 | 1006 | 9 | 303 | 27 | 1034 |
-
-## Distribution status
-
-Reported by **9** distros on [repology.org](https://repology.org/project/stylelint). **2** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `18.2.0` | ✅ latest |
-| Nix unstable | `18.2.0` | ✅ latest |
+| 30d | 2026-11-24 | 2 | 38 | 5 | 6 | 3 | 34 |
+| last60d | 2026-10-25 | 4 | 89 | 5 | 14 | 4 | 88 |
+| 90d | 2026-09-25 | 6 | 159 | 5 | 19 | 6 | 163 |
+| last180d | 2026-06-27 | 8 | 274 | 6 | 45 | 9 | 275 |
+| 360d | 2025-12-29 | 26 | 563 | 6 | 140 | 11 | 570 |
+| last720d | 2025-01-03 | 47 | 1008 | 6 | 305 | 25 | 1038 |
 
 ## Improve this data
 
@@ -82,4 +73,4 @@ Install metadata for stylelint lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:41:49Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T07:03:10Z._
