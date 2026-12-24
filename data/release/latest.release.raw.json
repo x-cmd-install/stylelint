@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/stylelint/stylelint/releases/466171418",
-  "assets_url": "https://api.github.com/repos/stylelint/stylelint/releases/466171418/assets",
-  "upload_url": "https://uploads.github.com/repos/stylelint/stylelint/releases/466171418/assets{?name,label}",
-  "html_url": "https://github.com/stylelint/stylelint/releases/tag/18.2.0",
-  "id": 466171418,
+  "url": "https://api.github.com/repos/stylelint/stylelint/releases/494530490",
+  "assets_url": "https://api.github.com/repos/stylelint/stylelint/releases/494530490/assets",
+  "upload_url": "https://uploads.github.com/repos/stylelint/stylelint/releases/494530490/assets{?name,label}",
+  "html_url": "https://github.com/stylelint/stylelint/releases/tag/18.3.0",
+  "id": 494530490,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,33 +25,21 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOAaRdW84byTYa",
-  "tag_name": "18.2.0",
-  "target_commitish": "e60149251e9cc353eda4ddf840b3ed6020cba80b",
-  "name": "18.2.0",
+  "node_id": "RE_kwDOAaRdW84dee-6",
+  "tag_name": "18.3.0",
+  "target_commitish": "0f606597b1a4cb7c991c20d1ffcbb9d71b44d12b",
+  "name": "18.3.0",
   "draft": false,
   "immutable": true,
   "prerelease": false,
-  "created_at": "2026-12-02T10:56:38Z",
-  "updated_at": "2026-12-02T11:07:33Z",
-  "published_at": "2026-12-02T11:07:33Z",
+  "created_at": "2026-12-23T12:12:28Z",
+  "updated_at": "2026-12-23T12:19:19Z",
+  "published_at": "2026-12-23T12:19:19Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/stylelint/stylelint/tarball/18.2.0",
-  "zipball_url": "https://api.github.com/repos/stylelint/stylelint/zipball/18.2.0",
-  "body": "It fixes 4 bugs.\r\n\r\n* Fixed: performance regression for file paths in many directories (#9676) (@christianvuerings).\r\n* Fixed: `NoFilesFoundError` message for escaped input paths (#9686) (@ybiquitous).\r\n* Fixed: `meta.url` missing trailing slashes for rules (#9684) (@lishaduck).\r\n* Fixed: `font-weight-notation` false positives and negatives for `font` shorthands with `normal` and a named weight (#9672) (@jeddy3).\r\n",
-  "reactions": {
-    "url": "https://api.github.com/repos/stylelint/stylelint/releases/466171418/reactions",
-    "total_count": 2,
-    "+1": 0,
-    "-1": 0,
-    "laugh": 0,
-    "hooray": 0,
-    "confused": 0,
-    "heart": 2,
-    "rocket": 0,
-    "eyes": 0
-  },
-  "mentions_count": 4
+  "tarball_url": "https://api.github.com/repos/stylelint/stylelint/tarball/18.3.0",
+  "zipball_url": "https://api.github.com/repos/stylelint/stylelint/zipball/18.3.0",
+  "body": "It adds 1 new option to a rule and fixes 8 bugs.\r\n\r\n* Added: `except: [\"with-alpha-component\"]` to `color-function-alias-notation` (#9699) (@ashish358).\r\n* Fixed: `cache` false negatives for a changed reference file or plugin package version (#9713) (@jeddy3).\r\n* Fixed: multi-line configuration comments and repeated rule names (#9711) (@jeddy3).\r\n* Fixed: `declaration-block-no-redundant-longhand-properties` autofix moving or removing comments (#9705) (@DungNguyen2203).\r\n* Fixed: `declaration-block-no-redundant-longhand-properties` false negatives for `border` (#9710) (@jeddy3).\r\n* Fixed: `declaration-block-no-redundant-longhand-properties` false positives for whole-value functions (#9723) (@Inf1mum).\r\n* Fixed: `declaration-property-value-keyword-no-deprecated` false positives and negatives for multi-value declarations with `ignoreKeywords` (#9732) (@mdabydeen).\r\n* Fixed: `relative-selector-nesting-notation` autofix misplacing whitespace in selector lists (#9697) (@danielrentz).\r\n* Fixed: `selector-no-unmatchable` false positives for `:only-child` on view transition pseudo-elements (#9707) (@jeddy3).\r\n",
+  "mentions_count": 6
 }
