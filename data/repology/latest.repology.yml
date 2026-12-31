@@ -1,14 +1,3 @@
-- repo: nix_unstable
-  srcname: stylelint
-  visiblename: stylelint
-  version: 18.2.0
-  origversion: null
-  status: newest
-  summary: Mighty CSS linter that helps you avoid errors and enforce conventions
-  maintainers:
-    - kamadorueda@gmail.com
-  licenses:
-    - MIT
 - repo: aur
   srcname: stylelint
   binname: stylelint
@@ -24,7 +13,7 @@
 - repo: homebrew
   srcname: stylelint
   visiblename: stylelint
-  version: 18.2.0
+  version: 18.3.0
   origversion: null
   status: newest
   summary: Modern CSS linter
@@ -92,5 +81,28 @@
   summary: Mighty CSS linter that helps you avoid errors and enforce conventions
   maintainers:
     - kamadorueda@gmail.com
+  licenses:
+    - MIT
+- repo: nix_unstable
+  srcname: stylelint
+  visiblename: stylelint
+  version: 18.2.0
+  origversion: null
+  status: outdated
+  summary: Mighty CSS linter that helps you avoid errors and enforce conventions
+  maintainers:
+    - kamadorueda@gmail.com
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: stylelint
+  binname: stylelint
+  visiblename: stylelint
+  version: 18.0.0
+  origversion: 18.0.0-1
+  status: outdated
+  summary: Mighty, modern CSS linter
+  maintainers:
+    - mewsen@aur
   licenses:
     - MIT
