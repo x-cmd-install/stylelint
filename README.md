@@ -47,31 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,584 · **Forks**: 1,051 · **Open issues**: 3,753 · **Contributors**: 440
+- **Stars**: 11,585 · **Forks**: 1,051 · **Open issues**: 3,754 · **Contributors**: 440
 
 ## Totals (cumulative)
 
-- **Releases**: 281 · **Merged PRs**: 5132 · **Open PRs**: 10 · **Closed issues**: 3648 · **Open issues**: 105 · **Commits**: 8166
+- **Releases**: 281 · **Merged PRs**: 5132 · **Open PRs**: 11 · **Closed issues**: 3648 · **Open issues**: 106 · **Commits**: 8166
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 31 | 9 | 5 | 8 | 24 |
-| last60d | 2026-11-01 | 4 | 80 | 9 | 14 | 8 | 77 |
-| 90d | 2026-10-02 | 5 | 137 | 9 | 18 | 11 | 152 |
-| last180d | 2026-07-04 | 8 | 274 | 10 | 43 | 14 | 273 |
-| 360d | 2026-01-05 | 26 | 559 | 10 | 140 | 16 | 565 |
-| last720d | 2025-01-10 | 47 | 995 | 10 | 303 | 28 | 1017 |
-
-## Distribution status
-
-Reported by **10** distros on [repology.org](https://repology.org/project/stylelint). **1** are ✅ on the latest upstream release, **9** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `18.3.0` | ✅ latest |
-| Nix unstable | `18.2.0` | ⚠️ outdated |
+| 30d | 2026-12-02 | 2 | 24 | 10 | 5 | 9 | 24 |
+| last60d | 2026-11-02 | 4 | 79 | 10 | 14 | 9 | 77 |
+| 90d | 2026-10-03 | 5 | 137 | 10 | 17 | 12 | 152 |
+| last180d | 2026-07-05 | 8 | 272 | 11 | 43 | 15 | 273 |
+| 360d | 2026-01-06 | 26 | 559 | 11 | 140 | 17 | 565 |
+| last720d | 2025-01-11 | 47 | 995 | 11 | 303 | 29 | 1017 |
 
 ## Improve this data
 
@@ -82,4 +73,4 @@ Install metadata for stylelint lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:29:09Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:55:37Z._
